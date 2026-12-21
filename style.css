@@ -41,3 +41,237 @@
 
 @media(max-width:850px){.gallery-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.gallery-grid{grid-template-columns:1fr}.upload-controls input[type="text"]{width:100%}}
+
+/* =====================================
+   UNYANYEMBE SCHOOL - LIGHT MODERN THEME
+===================================== */
+
+:root {
+  --navy: #17466b;
+  --blue: #2878a9;
+  --gold: #e5b94f;
+  --ink: #263746;
+  --muted: #607487;
+  --pale: #f2f7fb;
+}
+
+body {
+  background: #ffffff;
+  color: var(--ink);
+}
+
+/* HEADER */
+.site-header {
+  background: #ffffff;
+  color: var(--ink);
+  box-shadow: 0 3px 18px rgba(30, 70, 100, 0.10);
+}
+
+.brand strong {
+  color: #17466b;
+}
+
+.brand small {
+  color: #607487;
+}
+
+nav a {
+  color: #344e63;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #2878a9;
+}
+
+/* HERO */
+.hero {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(18, 65, 99, 0.78),
+      rgba(34, 105, 150, 0.45)
+    ),
+    url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1800&q=85')
+    center/cover;
+  color: #ffffff;
+}
+
+.eyebrow {
+  color: #ffe09a;
+}
+
+.hero-note {
+  color: #ffffff;
+}
+
+/* BUTTONS */
+.button {
+  background: #e5b94f;
+  color: #263746;
+  transition: 0.25s ease;
+}
+
+.button:hover {
+  background: #f1cc70;
+  transform: translateY(-2px);
+}
+
+/* SECTIONS */
+.section {
+  background: #ffffff;
+}
+
+.section-soft {
+  background: #f2f7fb;
+}
+
+.section-heading h2 {
+  color: #17466b;
+}
+
+.section-heading > p:last-child {
+  color: #607487;
+}
+
+/* CARDS */
+.value-card,
+.department-card,
+.news-card,
+.program-card,
+.gallery-card {
+  background: #ffffff;
+  border: 1px solid #e1eaf1;
+  box-shadow: 0 5px 20px rgba(30, 70, 100, 0.07);
+  transition: 0.25s ease;
+}
+
+.value-card:hover,
+.department-card:hover,
+.news-card:hover,
+.program-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(30, 70, 100, 0.12);
+}
+
+/* NOTICE */
+.notice {
+  background: #f0f7fc;
+  border-left: 4px solid #e5b94f;
+}
+
+.notice h3 {
+  color: #17466b;
+}
+
+/* SUBJECTS */
+.subject-grid span {
+  background: #f2f8fc;
+  color: #17466b;
+  border: 1px solid #dce9f2;
+}
+
+/* DEPARTMENTS */
+.dept-icon {
+  background: #e5f2fa;
+  color: #2878a9;
+}
+
+/* CONTACT */
+.contact-panel {
+  background: #eaf3f9;
+  color: #263746;
+  border: 1px solid #dce8f0;
+}
+
+.contact-panel h3 {
+  color: #17466b;
+}
+
+.contact-panel p {
+  color: #526a7e;
+}
+
+.contact-panel a:not(.button) {
+  color: #176a9b;
+  font-weight: 700;
+}
+
+.contact-side {
+  background: #dcecf7;
+}
+
+.button-light {
+  background: #17466b;
+  color: #ffffff;
+}
+
+/* FOOTER */
+.footer {
+  background: #17466b;
+  color: #ffffff;
+}
+
+.footer p {
+  color: #e0edf6;
+}
+
+/* GALLERY */
+.gallery-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery-card figcaption strong {
+  color: #17466b;
+}
+
+/* UPLOAD BOX */
+.upload-box {
+  background: #f2f7fb;
+  border-color: #b9d2e3;
+}
+
+.upload-box h3 {
+  color: #17466b;
+}
+
+.upload-status {
+  color: #176a9b;
+}
+
+/* LIGHTBOX */
+.lightbox {
+  background: rgba(15, 35, 52, 0.94);
+}
+
+/* ACCESSIBILITY */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #e5b94f;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .header-inner {
+    align-items: center;
+  }
+
+  nav {
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .gallery-card img {
+    height: 230px;
+  }
+}
